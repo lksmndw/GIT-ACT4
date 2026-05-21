@@ -1,0 +1,42 @@
+Instructions oh how to collaborate on GitHub
+
+1. Install Git on your computer.
+2. Create a PUBLIC repository on GitHub.
+3. Add a file named readme.txt with:
+   - Group members
+   - Task assignments
+4. Add collaborators in:
+   Settings > Collaborators
+   Add your members and teacher: madzamador
+5. Share the repository link with the group.
+
+FOR GROUP MEMBERS
+
+1. Clone the repository:
+git clone https://github.com/lksmndw/GIT-ACT4.git
+
+2. Open the project folder:
+cd YOUR-REPOSITORY
+
+3. Create your own branch:
+git checkout -b your-task-branch
+
+Example:
+git checkout -b introduction-section
+
+4. Make your changes.
+
+5. Save your changes:
+git add .
+git commit -m "Describe your changes"
+
+6. Push your branch to GitHub:
+git push origin your-task-branch
+
+FOR GROUP LEADER
+
+1. Merge branches into main:
+git merge branch-name
+
+2. Push the updated main branch:
+git push origin main
